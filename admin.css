@@ -1,0 +1,84 @@
+.admin-shell {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.admin-tabs .nav-link {
+    color: #f6f8ff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    margin-right: 8px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.admin-tabs .nav-link.active {
+    color: #1d2338;
+    background: linear-gradient(120deg, rgba(255, 209, 102, 0.95), rgba(255, 138, 91, 0.95));
+    border-color: rgba(255, 209, 102, 0.9);
+}
+
+.admin-table-wrap {
+    background: rgba(8, 20, 39, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 10px;
+}
+
+.admin-table {
+    margin-bottom: 0;
+}
+
+.admin-table td,
+.admin-table th {
+    white-space: nowrap;
+}
+
+.admin-table .admin-greeting {
+    max-width: 300px;
+    white-space: normal;
+}
+
+.admin-template-preview {
+    width: 96px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.admin-template-name {
+    min-width: 220px;
+    white-space: normal;
+}
+
+.admin-template-path {
+    max-width: 340px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.admin-card-preview-wrap {
+    display: grid;
+    place-items: center;
+}
+
+.admin-generated-card-stage {
+    width: min(100%, 980px);
+}
+
+.admin-fab-back {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 1100;
+    border-radius: 999px;
+    padding: 0.65rem 1rem;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .admin-table .btn {
+        margin-bottom: 6px;
+    }
+}

@@ -1,0 +1,3 @@
+// Supabase project configuration loaded from MCP.
+window.SUPABASE_URL = "https://mvnlpyqlohdgznyombds.supabase.co";
+window.SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im12bmxweXFsb2hkZ3pueW9tYmRzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI2NDU5NTgsImV4cCI6MjA4ODIyMTk1OH0.j0Vrt4594ERJOP0aFNkCMK2Pm6bbTZmM_lRmlJB04cc";
